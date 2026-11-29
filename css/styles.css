@@ -676,3 +676,9 @@ section[id] { scroll-margin-top: calc(var(--header-h) + var(--s1)); }
   .phone--b { margin-left: -12%; margin-top: 5rem; }
 }
 .footer-bottom .footer-legal { justify-content: flex-start; padding-top: var(--s2); }
+
+/* "What you can count on" promises under How we work */
+.how-promises { list-style: none; margin: var(--s5) 0 0; padding: 0; display: grid; gap: var(--s2); }
+.how-promises li { border: 1px solid var(--line-strong); border-radius: 16px; padding: var(--s3); font-size: 1.0625rem; line-height: 1.55; }
+.how-promises strong { display: block; color: var(--heading); font-size: 1.125rem; margin-bottom: .25rem; }
+@media (min-width: 860px) { .how-promises { grid-template-columns: repeat(3, 1fr); } }
