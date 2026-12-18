@@ -328,7 +328,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + var(--s1)); }
 .hero::after {
   content: ""; position: absolute; z-index: 0; pointer-events: none;
   right: -9%; top: 50%;
-  width: min(80vw, 700px); aspect-ratio: 198 / 284;
+  width: min(80vw, 700px); aspect-ratio: 160 / 130;
   transform: translateY(-50%);
   background-color: var(--watermark);
   -webkit-mask: url("../assets/logos/phenomiq-icon-white.svg") center / contain no-repeat;
